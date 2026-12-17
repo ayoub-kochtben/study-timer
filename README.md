@@ -5,6 +5,12 @@ A smart stopwatch that counts only your **effective working time**, using your w
 The timer runs while you are at your desk, and stops the moment you leave or pick up your phone.
  
 > Being at your desk doesn't necessarily mean working. You can only improve what you measure.
+
+## Demo video
+
+https://github.com/user-attachments/assets/2c5f3f26-4428-4ab3-aae5-6a0c4810bc24
+
+
  
 ## Features
  
