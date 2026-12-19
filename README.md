@@ -107,12 +107,4 @@ Detection thresholds (confidence, overlap between hand and phone) can be tuned i
  
 Python, OpenCV, MediaPipe, Ultralytics YOLOv8, PyQt6, matplotlib, SQLite.
  
-## Limitations
- 
-- A phone almost fully hidden by the hand may be missed.
-- Accuracy depends on lighting and camera quality.
-- A phone held outside the camera's field of view cannot be seen.
-## Privacy
- 
-All processing happens on your computer. Frames are analysed in memory and discarded. Only start and end times of study intervals are stored in the local database.
- 
+
